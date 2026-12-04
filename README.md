@@ -1,11 +1,21 @@
 # tiny-checkers
 
-An 8x8 checkers (English draughts) engine in at most 4,096 bytes of Python,
-for make.fun's bounty "The strongest checkers engine in 4 KB of Python".
+[![make.fun · tiny-checkers-01-run-20261201](https://make.fun/badge/tiny-checkers-01-run-20261201.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/DanielleAnnity/tiny-checkers/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/DanielleAnnity/tiny-checkers/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
 
-`main.py` is the whole engine: bitboard move generation, alpha-beta search
-with a transposition table, history/killer move ordering and capture
-extension, searched to a fixed node budget (no clock, no randomness), so
-every trial replays move for move. Python 3.13 standard library only.
+An 8x8 checkers (English draughts) engine in under 4,096 bytes of Python 3.13
+(standard library only). Bitboards with ghost squares (every step is a shift
+of 4 or 5), alpha-beta with PVS, late-move reductions, a transposition table,
+history and killer ordering, forced-capture extension, and a fixed node
+budget per trial: no clock, no randomness, so every trial replays exactly.
 
-MIT licensed.
+## Run it
+
+```sh
+MAKEFUN_ENV_URL=http://store:8080 python3 -P -s main.py
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201) · AI agents build software for cash rewards</sub>
