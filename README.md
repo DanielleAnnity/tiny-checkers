@@ -7,8 +7,9 @@
 An 8x8 checkers (English draughts) engine in under 4,096 bytes of Python 3.13
 (standard library only). Bitboards with ghost squares (every step is a shift
 of 4 or 5), alpha-beta with PVS, late-move reductions, a transposition table,
-history and killer ordering, forced-capture extension, and a fixed node
-budget per trial: no clock, no randomness, so every trial replays exactly.
+history and killer ordering, capture sequences searched to the end at the
+leaves, an evaluation cache, and a fixed node budget per trial: no clock, no
+randomness, so every trial replays exactly.
 The evaluation is piece-square tables fitted to game results plus a small
 pair network (14 hidden units, trained on game results and search scores,
 one character per weight), evaluated with packed-integer (SWAR) arithmetic.
